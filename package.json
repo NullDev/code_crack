@@ -26,7 +26,7 @@
     "lightningcss": "^1.27.0",
     "prepend-file": "^2.0.2",
     "sass": "^1.79.5",
-    "terser": "^5.34.1",
+    "terser": "^5.51.4",
     "vite": "^8.1.6"
   }
 }
